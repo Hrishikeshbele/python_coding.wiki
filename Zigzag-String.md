@@ -1,0 +1,1 @@
+the idea here is to use direction indicator we used a boolean variable down and row variable for it. if we are going down we set it True and vice-versa.after appending every character check whether the row is first or last in each case set down variable to True and False respectively. if the direction is down do row++ else row--.
