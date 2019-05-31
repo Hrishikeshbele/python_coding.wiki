@@ -2,9 +2,12 @@
 
 
 ***
-1.**roman to integer problem:**
+### 1.**roman to integer problem:**
    
-**idea**:
-Take symbol one by one from starting from index 0. If the current value of a symbol is greater than or equal to the value of the next symbol, then add this value to the running total. else subtract this value by adding the value of the next symbol to the running total.
+the idea here is Take symbol one by one from starting from index 0. If the current value of a symbol is greater than or equal to the value of the next symbol, then add this value to the running total. else subtract this value by adding the value of the next symbol to the running total.
 
 ***
+
+### 2. no of 1 bit's problem:
+the idea here is to convert int into its binary form and then check it for every bit.
+
