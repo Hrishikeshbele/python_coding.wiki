@@ -1,2 +1,5 @@
 ### 1.Zigzag String problem:
 the idea here is to use direction indicator we used a boolean variable down and row variable for it. if we are going down we set it True and vice-versa.after appending every character check whether the row is first or last in each case set down variable to True and False respectively. if the direction is down do row++ else row--.
+
+### 2.Min XOR value
+the trick here is to sort the array which reduces our computation from o(n^2) to o(n).then take the XOR of the consecutive array elements to find the min of them because of (B XOR C) < (A XOR B) if A,B,C such as A <= C <= B, you can find proof of it by googling it.
