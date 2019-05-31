@@ -10,4 +10,8 @@ the idea here is Take symbol one by one from starting from index 0. If the curre
 
 ### 2. no of 1 bit's problem:
 the idea here is to convert int into its binary form and then check it for every bit.
+***
 
+
+### 3.Reverse Bits int problem
+here first we converted int to its 32 bit binary form using bin() and zfill() builtin function and reversed it using slicing and then returned its int value.
