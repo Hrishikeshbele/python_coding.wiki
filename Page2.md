@@ -3,3 +3,6 @@ the idea here is to use direction indicator we used a boolean variable down and 
 
 ### 2.Min XOR value
 the trick here is to sort the array which reduces our computation from o(n^2) to o(n).then take the XOR of the consecutive array elements to find the min of them because of (B XOR C) < (A XOR B) if A,B,C such as A <= C <= B, you can find proof of it by googling it.
+
+### 3.intersection of link lists
+the trick here is point the head of both linked list to same distance from the end and then iterate while checking for equality of any element in A to any element in B.
