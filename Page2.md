@@ -10,6 +10,6 @@ the trick here is point the head of both linked list to the same distance from t
 ### 4.reversing the linked list
 the idea here is to maintain three variable that keeps track of prev, curr and next element. first we store the address of next element in next var then we assign prev elm as our next element as this will point in reverse direction then we assing curr elm to prev var to be used in next iteration and finally next elm to curr var to move forward and as we know prev hold address for head node of new list.
 
-5. Remove Duplicates from a sorted linked list
+### 5. Remove Duplicates from a sorted linked list
 the idea is use curr variable to keep track of curr elm and use curr.next to terminate loop.in the loop we check for the 
 condition if curr value is equal to next value then to assign the address of next to next value to curr node this will delete the duplicates else we increment curr variable to next element.
