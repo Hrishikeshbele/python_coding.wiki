@@ -5,4 +5,7 @@ the idea here is to use direction indicator we used a boolean variable down and 
 the trick here is to sort the array which reduces our computation from o(n^2) to o(n).then take the XOR of the consecutive array elements to find the min of them because of (B XOR C) < (A XOR B) if A,B,C such as A <= C <= B, you can find proof of it by googling it.
 
 ### 3.intersection of link lists
-the trick here is point the head of both linked list to same distance from the end and then iterate while checking for equality of any element in A to any element in B.
+the trick here is point the head of both linked list to the same distance from the end and then iterate while checking for equality of any element in A to any element in B.
+
+### 4.reversing the linked list
+the idea here is to maintain three variable that keeps track of prev, curr and next element. first we store the address of next element in next var then we assign prev elm as our next element as this will point in reverse direction then we assing curr elm to prev var to be used in next iteration and finally next elm to curr var to move forward and as we know prev hold address for head node of new list.
