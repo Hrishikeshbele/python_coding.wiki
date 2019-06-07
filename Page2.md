@@ -13,3 +13,6 @@ the idea here is to maintain three variable that keeps track of prev, curr and n
 ### 5. Remove Duplicates from a sorted linked list
 the idea is use curr variable to keep track of curr elm and use curr.next to terminate loop.in the loop we check for the 
 condition if curr value is equal to next value then to assign the address of next to next value to curr node this will delete the duplicates else we increment curr variable to next element.
+
+### 6. Swap List Nodes in pairs
+idea here is to swap curr and next element and then increment curr elm by two until while condition satisfies. 
