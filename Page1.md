@@ -17,4 +17,8 @@ the idea here is to create 2 pointers and use them. increment both pointers by 1
 
 
 ### 4.Reverse Bits int problem
-here first we converted int to its 32 bit binary form using bin() and zfill() builtin function and reversed it using slicing and then returned its int value.
+here first we converted int to its 32-bit binary form using bin() and zfill() builtin function and reversed it using slicing and then returned its int value.
+
+5.linked list cycle first elm detection problem
+here we initialize 2 pointer i,j to head node A and then increment them until we found situation s.t j==i, if we found this situation then we break out of the loop and conclude that loop is present in the linked list otherwise return none.
+to find the first elm of the cycle we initialize slow var to head node A and j to its curr position we increment both slow and j until we found slow==j which is a position of first cycle elm. 
