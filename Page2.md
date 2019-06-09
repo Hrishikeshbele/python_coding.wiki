@@ -16,3 +16,6 @@ condition if curr value is equal to next value then to assign the address of nex
 
 ### 6. Swap List Nodes in pairs
 idea here is to swap curr and next element and then increment curr elm by two until while condition satisfies. 
+
+7.Reorder linked List
+the idea here is to find the midpoint of the linked list and then break the linked list into two lists left and right and then inserting element of the right list after each left elm.
