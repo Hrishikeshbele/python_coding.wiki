@@ -24,3 +24,8 @@ here first we converted int to its 32-bit binary form using bin() and zfill() bu
 ### 5.linked list cycle first elm detection problem
 here we initialize 2 pointer i,j to head node A and then increment them until we found situation s.t j==i, if we found this situation then we break out of the loop and conclude that loop is present in the linked list otherwise return none.
 to find the first elm of the cycle we initialize slow var to head node A and j to its curr position we increment both slow and j until we found slow==j which is a position of first cycle elm. 
+***
+
+
+### 6.insertion sort linked list
+we use same idea here as insertion sort.we created two pointers one to iterate through sorted linked list i.e point and second for key(elm we compare)i.e A itself.first we point A to second node and point to head of A.then we iterated through point until we find A that is unsorted list each time when we find elm > key we exchange that with key else increment point.after each while iteration we assign point variable to head to iterate through unsorted list and increment A by one node.
