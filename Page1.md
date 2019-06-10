@@ -29,3 +29,8 @@ to find the first elm of the cycle we initialize slow var to head node A and j t
 
 ### 6.insertion sort linked list
 we use same idea here as insertion sort.we created two pointers one to iterate through sorted linked list i.e point and second for key(elm we compare)i.e A itself.first we point A to second node and point to head of A.then we iterated through point until we find A that is unsorted list each time when we find elm > key we exchange that with key else increment point.after each while iteration we assign point variable to head to iterate through unsorted list and increment A by one node.
+***
+
+
+### 7.checking parentheses problem
+algo is to iterate through given string if current elm is opening symbol push it into a stack else if clossing symbol and top of stack have an opening of same type then continue and after iterating through each elm check if len of the stack is 0 then return true otherwise false.
