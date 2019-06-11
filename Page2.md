@@ -17,5 +17,8 @@ condition if curr value is equal to next value then to assign the address of nex
 ### 6. Swap List Nodes in pairs
 idea here is to swap curr and next element and then increment curr elm by two until while condition satisfies. 
 
-7.Reorder linked List
+### 7.Reorder linked List
 the idea here is to find the midpoint of the linked list and then break the linked list into two lists left and right and then inserting element of the right list after each left elm.
+
+### 8.Nearest Smaller Element
+the naive approach would be for every elm of list check for min in lelf of curr elm.we can reduce the search by removing smaller elm from the left of curr elm which are smaller than curr elm since they are not any use to us as curr will be smaller than them. the idea here is to maintain the stack of such elm and every time iterate through the stack to find min elm if none of elm is smaller than curr stack would be empty and we will append -1.and add curr elem every time to stack.
