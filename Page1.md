@@ -34,7 +34,13 @@ we use same idea here as insertion sort.we created two pointers one to iterate t
 
 ### 7.checking parentheses problem
 algo is to iterate through given string if current elm is opening symbol push it into a stack else if clossing symbol and top of stack have an opening of same type then continue and after iterating through each elm check if len of the stack is 0 then return true otherwise false.
+***
+
 
 ### 8.Evaluate Expression in Reverse Polish Notation
 first, we created stack for performing mathematical operations and storing results and each int value. then created dict to turn string operator into a mathematical operator using operator module in python. then iterate through the list and when we found the operator then take out last 2 elms and perform the operation on them and store value in ans else store value to the stack.
+***
+
+### 9.Min Stack
+the idea here is to maintain 2 stacks one to keep track of min elm in stack and other is the main stack.in push operation we check if a minstack stack is empty we append elm x to both stacks otherwise we append min of x and minstack top elm to minstack and x to stack.in pop operation we pop elm from both the stack so if min elm is removed from main stack it wil be removed from minstack also. for getmin, we return the top elm of the stack. other operations remain the same.
 
