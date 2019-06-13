@@ -44,3 +44,8 @@ first, we created stack for performing mathematical operations and storing resul
 ### 9.Min Stack
 the idea here is to maintain 2 stacks one to keep track of min elm in stack and other is the main stack.in push operation we check if a minstack stack is empty we append elm x to both stacks otherwise we append min of x and minstack top elm to minstack and x to stack.in pop operation we pop elm from both the stack so if min elm is removed from main stack it wil be removed from minstack also. for getmin, we return the top elm of the stack. other operations remain the same.
 
+***
+
+10.all possible subsets with duplicates
+idea here is to use prev calculated list elms. first, we initialize list with empty list as first elm then we sort given list to since our solution is based on sorted list of comparing last elm with curr elm.then if curr elm is the first elm of list or if last elm is not equal to curr elm then assign len of res list to k var.k var will play important role here every time if consecutive elms are not equal we start from start of res list and will add curr elm to each elm of list this will give us all subset for curr elm and if consecutive elm are equal then we just take elm corresponding last elm and add curr elm in them, in this case k value will be len of last res list or will point to first elm of elms corresponding last elm.
+
