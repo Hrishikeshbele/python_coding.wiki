@@ -3,4 +3,7 @@ after observing output for some n,we can observe the pattern that graycode(n) is
 other part include reversing graycode of n-1 and then adding 2**(n-1) to each elm of that list.
 
 ### 22.pair of diff=k problem
-we are using dict hashing since avg time complexity for accessing elm in dict is o(1) idea is check if there is any elm in dict equal to  x+-B. we check this condition for every elm in set using iteration if we din't find any such elm then we add that elm to dict with key equal to elm and value true/false. 
+we are using dict hashing since avg time complexity for accessing elm in dict is o(1) idea is to check if there is any elm in dict equal to  x+-B. we check this condition for every elm in a set using iteration if we didn't find any such elm then we add that elm to dict with key equal to elm and value true/false.
+
+### 23.Anagrams
+here the idea is to maintain a dict with key as sorted string or ascii sum of string and their value as their index.we check for every string if there is already string with the same character then we add an index of curr string to value of the string in dict else we add that str to dict as key and index as value and finally return the values of keys.
