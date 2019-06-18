@@ -7,3 +7,6 @@ we are using dict hashing since avg time complexity for accessing elm in dict is
 
 ### 23.Anagrams
 here the idea is to maintain a dict with key as sorted string or ascii sum of string and their value as their index.we check for every string if there is already string with the same character then we add an index of curr string to value of the string in dict else we add that str to dict as key and index as value and finally return the values of keys.
+
+24.max Points on the Straight Line problem
+here idea is to maintain a dictionary of all slopes, vertical line pts, horizontal line pts and also keep eye on no of duplicates.we iterate for every elm in a list, if we found duplicates then increase duplicate count, same for vertical and horizontal pts.every iteration we find max and then clear the dict.
