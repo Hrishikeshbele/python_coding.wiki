@@ -12,6 +12,6 @@ here the idea is to maintain a dict with key as sorted string or ascii sum of st
 here idea is to maintain a dictionary of all slopes, vertical line pts, horizontal line pts and also keep eye on no of duplicates.we iterate for every elm in a list, if we found duplicates then increase duplicate count, same for vertical and horizontal pts.every iteration we find max and then clear the dict.
 
 
-25.Balanced Binary Tree
+### 25.Balanced Binary Tree
 to check whether tree is balanced or not we check 3 properties of tree:
 1.right subtree is balanced, 2.left subtree is balanced,3.diff betwn height of right and left subtree is less than equal to 1.here we write one helper function to calculate the height of binary tree.and check above if above 3 properties hold or not with the base condition.
