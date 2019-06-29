@@ -18,4 +18,7 @@ to check whether tree is balanced or not we check 3 properties of tree:
 
 
 ### 26.Identical Binary Trees
-here we write 2 base condition of if both trees are empty we return 1 and other when one of them is empty here we return 0. then we check recursively value at the perticular node for both trees is equal or not. if we satisfy 3 of the above condition then we return 1. 
+here we write 2 base condition of if both trees are empty we return 1 and other when one of them is empty here we return 0. then we check recursively value at the perticular node for both trees is equal or not. if we satisfy 3 of the above condition then we return 1.
+
+### 27.Sorted Array To Balanced BST
+idea here is to Get the Middle of the array and make it root.then Recursively do same for left half and right half,Get the middle of left half and make it left child of the root created in step 1, Get the middle of right half and make it right child of the root created in step 1.
