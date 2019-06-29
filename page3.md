@@ -17,5 +17,5 @@ to check whether tree is balanced or not we check 3 properties of tree:
 1.right subtree is balanced, 2.left subtree is balanced,3.diff betwn height of right and left subtree is less than equal to 1.here we write one helper function to calculate the height of binary tree.and check above if above 3 properties hold or not with the base condition.
 
 
-26.Identical Binary Trees
-here we write 2 base condition of if both trees is empty  we return 1 and other when one of them is empty here we return 0. then then we check recursively value at perticular node for both trees is equal or not. if we satisfy 3 of the above condition then we return 1. 
+### 26.Identical Binary Trees
+here we write 2 base condition of if both trees are empty we return 1 and other when one of them is empty here we return 0. then we check recursively value at the perticular node for both trees is equal or not. if we satisfy 3 of the above condition then we return 1. 
