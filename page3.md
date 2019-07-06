@@ -22,3 +22,9 @@ here we write 2 base condition of if both trees are empty we return 1 and other 
 
 ### 27.Sorted Array To Balanced BST
 idea here is to Get the Middle of the array and make it root.then Recursively do same for left half and right half,Get the middle of left half and make it left child of the root created in step 1, Get the middle of right half and make it right child of the root created in step 1.
+
+### 28.Highest product problem
+It is always max of(smallest two negative digits and biggest positive or last three big positive numbers.
+Sort the given array in ascending order and you have to take the maximum of these cases to get the answer.
+product of last 3 numbers in sorted array
+Product of first two and last number in the sorted array.
