@@ -28,3 +28,10 @@ It is always max of(smallest two negative digits and biggest positive or last th
 Sort the given array in ascending order and you have to take the maximum of these cases to get the answer.
 product of last 3 numbers in sorted array
 Product of first two and last number in the sorted array.
+
+### 29.Assigh Mice to Hole problem
+the idea here is to sort both arrays mice and hole and take diff of each corresponding elm's in arrays so that we assign hole to mice s.t distance betwn them is minimized.
+Proof of correctness:
+Let i1 < i2 be the positions of two mice and let j1 < j2 be the positions of two holes. It suffices to show via case analysis that
+max(|i1-j1|, |i2-j2|) <= max(|i1-j2|, |i2-j1|), 
+   where '|a - b|' represent absolute value of (a - b)
