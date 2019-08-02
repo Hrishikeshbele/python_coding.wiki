@@ -35,3 +35,15 @@ Proof of correctness:
 Let i1 < i2 be the positions of two mice and let j1 < j2 be the positions of two holes. It suffices to show via case analysis that
 max(|i1-j1|, |i2-j2|) <= max(|i1-j2|, |i2-j1|), 
    where '|a - b|' represent absolute value of (a - b)
+
+### 30.spiral order matrix
+following is the approach I followed:
+Here's how the matrix changes by always extracting the first row and rotating the remaining matrix counter-clockwise:
+
+    |1 2 3|      |6 9|      |8 7|      |4|  =>  |5|  =>  ||
+    |4 5 6|  =>  |5 8|  =>  |5 4|  =>  |5|
+    |7 8 9|      |4 7|
+Now look at the first rows we extracted:
+
+    |1 2 3|      |6 9|      |8 7|      |4|      |5|
+Those concatenated are the desired result.
